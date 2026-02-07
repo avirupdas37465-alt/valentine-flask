@@ -1,0 +1,45 @@
+<h1>Will you be my Valentine? 💖</h1>
+
+<button id="yesBtn" onclick="yesClick()">YES</button>
+<button onclick="noClick()">NO</button>
+
+<p id="msg" style="color:red; font-size:18px;"></p>
+
+<script>
+let messages = [
+
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+    "Are you sure? 😢",
+  
+
+  "Please think again 💔",
+  "nah nah nah ikik ...",
+  "My heart is waiting  💘",
+  "ik ik u wont ",
+  "ik ik ikkkkkkkkkkk u wont",
+  "Last chance 😭"
+];
+
+let index = 0;
+
+function noClick() {
+  document.getElementById("msg").innerText = messages[index];
+  index = (index + 1) % messages.length;
+
+  let yesBtn = document.getElementById("yesBtn");
+  let size = window.getComputedStyle(yesBtn).fontSize;
+  yesBtn.style.fontSize = (parseFloat(size) + 100) + "px";
+}
+
+function yesClick() {
+  alert("YAYYYY 💖🥰");
+}
+</script>
